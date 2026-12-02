@@ -1,0 +1,11 @@
+reg_id,name,department,ticket_type,amount_inr
+R001,Asha,CSE,Day,150
+R002,Ravi,ECE,Pass,350
+R003,Meera,IT,VIP,500
+R004,Karan,CSE,Pass,350
+R005,Neha,MECH,Day,350
+R006,Aman,CIVIL,Day,150
+R007,Pooja,IT,Pass,abc
+R008,Rahul,ECE,Day,150
+R009,Sneha,CSE,Pass,350
+R010,Vikas,MECH,Day,150
