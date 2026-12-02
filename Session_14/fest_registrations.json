@@ -1,0 +1,86 @@
+[
+  {
+    "reg_id": "FEST001",
+    "name": "Aarav",
+    "department": "CSE",
+    "ticket_type": "Day",
+    "amount_inr": 150
+  },
+  {
+    "reg_id": "FEST002",
+    "name": "Diya",
+    "department": "Mech",
+    "ticket_type": "Day",
+    "amount_inr": 150
+  },
+  {
+    "reg_id": "FEST003",
+    "name": "Rohan",
+    "department": "Civil",
+    "ticket_type": "Pass",
+    "amount_inr": 350
+  },
+  {
+    "reg_id": "FEST004",
+    "name": "Sneha",
+    "department": "EC",
+    "ticket_type": "Day",
+    "amount_inr": 150
+  },
+  {
+    "reg_id": "FEST005",
+    "name": "Kabir",
+    "department": "CSE",
+    "ticket_type": "Day",
+    "amount_inr": 150
+  },
+  {
+    "reg_id": "FEST006",
+    "name": "Meera",
+    "department": "Mech",
+    "ticket_type": "Pass",
+    "amount_inr": 350
+  },
+  {
+    "reg_id": "FEST007",
+    "name": "Arjun",
+    "department": "Civil",
+    "ticket_type": "Day",
+    "amount_inr": 150
+  },
+  {
+    "reg_id": "FEST008",
+    "name": "Ishita",
+    "department": "EC",
+    "ticket_type": "Day",
+    "amount_inr": 150
+  },
+  {
+    "reg_id": "FEST009",
+    "name": "Vikram",
+    "department": "CSE",
+    "ticket_type": "Pass",
+    "amount_inr": 350
+  },
+  {
+    "reg_id": "FEST010",
+    "name": "Naina",
+    "department": "Mech",
+    "ticket_type": "Day",
+    "amount_inr": 150
+  },
+  {
+    "reg_id": "FEST011",
+    "name": "Aditya",
+    "department": "Civil",
+    "ticket_type": "Day",
+    "amount_inr": 150
+  },
+  {
+    "reg_id": "FEST012",
+    "name": "Pooja",
+    "department": "EC",
+    "ticket_type": "Pass",
+    "amount_inr": 350
+  }
+]
