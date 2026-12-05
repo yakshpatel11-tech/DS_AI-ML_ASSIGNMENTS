@@ -1,0 +1,14 @@
+{
+    "most_volatile_city": "Delhi",
+    "below_average_cities": [
+        "Ahmedabad",
+        "Surat",
+        "Vadodara",
+        "Rajkot",
+        "Mumbai",
+        "Pune",
+        "Bengaluru",
+        "Chennai"
+    ],
+    "readings_above_60": 71
+}
