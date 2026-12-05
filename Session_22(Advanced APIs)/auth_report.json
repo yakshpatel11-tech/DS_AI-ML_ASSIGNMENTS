@@ -1,0 +1,27 @@
+[
+    {
+        "call": "api_key_header",
+        "status": 200,
+        "result": "Key received: my_key_123"
+    },
+    {
+        "call": "api_key_query",
+        "status": 200,
+        "result": "Key received: my_key_123"
+    },
+    {
+        "call": "bearer_token",
+        "status": 200,
+        "result": "Authenticated: True"
+    },
+    {
+        "call": "basic_auth",
+        "status": 200,
+        "result": "Authenticated: True"
+    },
+    {
+        "call": "bearer_missing",
+        "status": 401,
+        "result": "Rejected because token is missing"
+    }
+]
