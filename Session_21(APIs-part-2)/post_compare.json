@@ -1,0 +1,18 @@
+{
+    "data": {
+        "form": {
+            "course": "data_science",
+            "student": "Yaksh"
+        },
+        "json": null,
+        "content_type": "application/x-www-form-urlencoded"
+    },
+    "json": {
+        "form": {},
+        "json": {
+            "course": "data_science",
+            "student": "Yaksh"
+        },
+        "content_type": "application/json"
+    }
+}
